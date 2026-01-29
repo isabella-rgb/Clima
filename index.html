@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--Makes it work on different screen sizes-->
+        <title>Clima</title>
+        <link rel="stylesheet" href="style.css">       <!--Link to CSS file-->
+        <script defer src="script.js"></script>        <!--Link to JavaScript file-->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        />
+    </head>
+    <body>
+        <div class="container">
+            <div class="weather-input">     <!--User inut and current weather display-->
+                <div class="input-group">
+                    <input type="text" id="userlocation" placeholder="Seacrh places.."/>         <!--Search tap for lopcation-->
+                    
+                    <select class="converter" id="converter">         <!--temperature unit-->          
+                        <option>°C</option>
+                        
+                    </select>
+
+                    
+                    <i class="fas fa-search-location" onclick=" findUserLocation()"></i>
+                    
+                </div>
+                <div class="weatherIcon"></div>     <!--Current weather info-->
+                <h2 class="temperature"></h2>
+                <div class="feelslike"></div>
+                <div class="description"></div>
+                <hr />
+                <div class="date"></div>
+                <div class="city"></div>
+            </div> 
+
+            <div class="weather-output">    <!--weather highlights-->
+                <h2 class="heading">Today's Highlights</h2>
+                <div class="Highlights">
+
+                    <div class="humidity">   <!--Humidity info-->
+                        Humidity 
+                        <i class="fa-solid fa-droplet"></i>
+                        <h1 id="HValue"></h1>
+                    </div>
+
+                    <div class="wind-speed">   <!--Wind Speed info-->
+                        Wind Speed 
+                        <i class="fa-solid fa-wind"></i>
+                        <h1 id="WValue"></h1>
+                    </div>
+
+                    <div class="sun">
+                        <div class="sun-item">
+                            <i class="fa-solid fa-sun"></i>
+                            <h1 id="SRValue"></h1>
+                            <p>Sunrise</p>
+                        </div>
+                        
+                        <div class="sun-item">
+                            <i class="fa-regular fa-sun"></i>
+                            <h1 id="SSValue"></h1>
+                            <p>Sunset</p>
+                        </div>
+                    </div>
+
+                    <div class="clouds">   <!--Clouds info-->
+                        Clouds
+                        <i class="fa-solid fa-cloud"></i>
+                        <h1 id="CValue"></h1>
+                    </div>
+                    
+                    <div class="pressure">  <!--Pressure info-->
+                        Pressure 
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <h1 id="PValue"></h1>
+                    </div>
+
+                    <div class="tempmax">
+                        Highest Temperature
+                        <i class="fas fa-temperature-high  "></i>
+                        <h1 id="TMValue"></h1>
+                    </div>
+
+                    <div class="tempmin">
+                        Lowest Temperature
+                        <i class="fa-solid fa-temperature-low "></i>
+                        <h1 id="TLValue"></h1>
+                    </div>
+
+                    <div class="visibility">
+                        Visibility
+                        <i class="fa-solid fa-eye"></i>
+                        <h1 id="VValue"></h1>
+                    </div>
+                </div>
+                <br />
+                <h2 class="heading">This Week Highlights</h2>
+                <div class="Forecast"></div>
+            </div>
+        </div>
+    </body>
+</html>
